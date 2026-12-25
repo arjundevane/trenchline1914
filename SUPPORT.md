@@ -2,6 +2,7 @@
 
 Need help with Trenchline 1914, have a feature request, or want to report a bug?
 
+- **Field Manual (Units & Stats):** [FIELD_MANUAL.md](FIELD_MANUAL.md)
 - **Email:** [arjundevane@gmail.com](mailto:arjundevane@gmail.com)
 - **Bug Reports & Feature Requests:** [GitHub Issues](https://github.com/arjundevane/trenchline1914/issues)
 - **Privacy Policy:** [PRIVACY.md](PRIVACY.md)
@@ -26,7 +27,7 @@ When hit by small-arms fire (rifle pillboxes or machine guns), enemy **Infantrym
 Yes — all 15 campaign operations and *The Hundred Days* Endless Mode are **100% playable offline**. If you are signed in to **Apple Game Center**, your progress automatically updates **3 leaderboards** (*High Command XP*, *The Hundred Days (Endless)*, and *Western Front Eliminations*) and **10 achievements** (900 points). When signed out, an in-app leaderboard view is shown instead.
 
 ### Where can I check unit stats, Tier 3 branches, and faction bonuses?
-Open the built-in **FIELD MANUAL** directly from the **Faction Select**, **Campaign Map**, or **Pause** screen for complete stats, doctrine modifiers, Tier 3 specializations, High Command Call-Ins, and enemy counter-tactics.
+Open the built-in **FIELD MANUAL** directly from the **Faction Select**, **Campaign Map**, or **Pause** screen for complete stats, doctrine modifiers, Tier 3 specializations, High Command Call-Ins, and enemy counter-tactics. You can also browse the complete [Western Front Field Manual](FIELD_MANUAL.md) right here on GitHub.
 
 ### How do I report a bug?
 Please open an issue on [GitHub Issues](https://github.com/arjundevane/trenchline1914/issues) or email [arjundevane@gmail.com](mailto:arjundevane@gmail.com) with:

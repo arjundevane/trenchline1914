@@ -8,6 +8,7 @@
     <img src="https://img.shields.io/badge/Play-Offline%20%7C%20Game%20Center-8F2D24?style=flat-square" alt="Offline | Game Center" />
   </p>
   <p>
+    <a href="FIELD_MANUAL.md">Field Manual (Units &amp; Stats)</a> ·
     <a href="SUPPORT.md">Support &amp; FAQ</a> ·
     <a href="PRIVACY.md">Privacy Policy</a> ·
     <a href="https://github.com/arjundevane/trenchline1914/issues">Report an Issue</a>
@@ -161,7 +162,7 @@ Excavate interlocking trenches, deploy and specialize period emplacements, unlea
 
 ### Game Center & Built-In Field Manual
 - Compete across **3 classic Game Center leaderboards** (*High Command XP*, *The Hundred Days (Endless)*, and *Western Front Eliminations*) and unlock **10 achievements** (900 points).
-- Consult the built-in **Western Front Field Manual** anytime from the **Faction Select**, **Campaign Map**, or **Pause** screen.
+- Consult the built-in **[Western Front Field Manual](FIELD_MANUAL.md)** anytime from the **Faction Select**, **Campaign Map**, or **Pause** screen.
 
 ---
 
@@ -172,6 +173,8 @@ Excavate interlocking trenches, deploy and specialize period emplacements, unlea
 | **British Empire** | Entente Powers | **Hold the Line** | Emplacements take **-20%** dmg; repairs **25%** vs 35% (`20 REQ / HP` HQ repair) | *Vickers MG* • *QF 18-Pdr Shrapnel* |
 | **French Republic** | Entente Powers | **Élan & Rapid Barrage** | Mortars, flamethrowers & guns reload **+18% faster** | *Canon de 75* • *37mm Mle 1916 TRP* |
 | **German Empire** | Central Powers | **Heavy Ordnance** | Ordnance & flame damage **+20%**; upgrades **-10%** | *MG 08 Heavy MG* • *17cm Minenwerfer* |
+
+See the full **[Western Front Field Manual](FIELD_MANUAL.md)** for complete unit icons, Tier 1–3 stats, branching specializations, High Command Call-Ins, and enemy counter-tactics.
 
 ---
 
