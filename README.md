@@ -3,12 +3,13 @@
   <h1>Trenchline 1914</h1>
   <p><strong>Dig custom trenchlines, command three historical empires, and hold the 1914–1918 Western Front — on iPhone and iPad.</strong></p>
   <p>
+    <a href="https://apps.apple.com/us/app/trenchline-1914/id6852262131"><img src="https://img.shields.io/badge/Download%20on%20the-App%20Store-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="Download on the App Store" /></a>
     <img src="https://img.shields.io/badge/Platform-iOS%2017%2B%20%7C%20iPadOS%2017%2B-4B5836?style=flat-square" alt="Platform iOS 17+ | iPadOS 17+" />
     <img src="https://img.shields.io/badge/Campaigns-3%20Empires%20%7C%2015%20Operations%20%2B%20Endless-9C7A3C?style=flat-square" alt="3 Empires | 15 Operations + Endless" />
     <img src="https://img.shields.io/badge/Play-Offline%20%7C%20Game%20Center-8F2D24?style=flat-square" alt="Offline | Game Center" />
-    <img src="https://img.shields.io/badge/Launch%20Date-January%201%2C%202027-2F4A3C?style=flat-square" alt="Launch Date January 1, 2027" />
   </p>
   <p>
+    <a href="https://apps.apple.com/us/app/trenchline-1914/id6852262131">App Store</a> ·
     <a href="FIELD_MANUAL.md">Field Manual (Units &amp; Stats)</a> ·
     <a href="SUPPORT.md">Support &amp; FAQ</a> ·
     <a href="PRIVACY.md">Privacy Policy</a> ·
@@ -28,7 +29,7 @@
 
 Excavate interlocking trenches, deploy and specialize period emplacements, unleash High Command Call-Ins, and command the **British Empire**, **French Republic**, or **German Empire** across **15 historical 1914–1918 Western Front operations** plus **The Hundred Days** Endless Mode. Play 100% offline with optional native **Game Center** leaderboards and achievements.
 
-**Launching January 1, 2027** on the App Store for **iPhone and iPad**.
+**Now available on the [App Store](https://apps.apple.com/us/app/trenchline-1914/id6852262131)** for **iPhone and iPad**.
 
 ---
 
